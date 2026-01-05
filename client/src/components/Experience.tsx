@@ -67,6 +67,22 @@ const BEEF_CUTS: BeefCut[] = [
     width: "15%",
     height: "12%",
   },
+  {
+    name: "Plate",
+    description: "The 'Short Plate' is located below the rib. It's the source of skirt steak and often used for ground beef or fatty roasts.",
+    top: "35%",
+    left: "40%",
+    width: "12%",
+    height: "15%",
+  },
+  {
+    name: "Shank",
+    description: "The leg portion. Extremely tough with a lot of connective tissue. Best braised to make it tender and flavorful.",
+    top: "55%",
+    left: "75%",
+    width: "10%",
+    height: "25%",
+  },
 ];
 
 export const Experience = () => {
