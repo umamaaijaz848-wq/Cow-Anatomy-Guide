@@ -100,21 +100,22 @@ export const Experience = () => {
           </p>
         </header>
 
-        <div className="relative group perspective-1000">
-          <div className="relative rounded-3xl overflow-hidden bg-white shadow-2xl border border-neutral-200 p-4 transition-transform duration-500 hover:scale-[1.01]">
+        <div className="relative group [perspective:1000px]">
+          <div className="relative rounded-3xl overflow-hidden bg-white shadow-[0_50px_100px_-20px_rgba(0,0,0,0.25),0_30px_60px_-30px_rgba(0,0,0,0.3)] border border-neutral-200 p-4 transition-all duration-700 ease-out hover:scale-[1.02] hover:[transform:rotateX(2deg)_rotateY(-2deg)] hover:shadow-[0_70px_120px_-20px_rgba(0,0,0,0.35),0_40px_80px_-30px_rgba(0,0,0,0.4)]">
+            <div className="absolute inset-0 bg-gradient-to-tr from-black/5 to-transparent pointer-events-none z-10" />
             <img 
               src={cowImage} 
               alt="Anatomical Cow" 
-              className="w-full h-auto object-contain select-none"
+              className="w-full h-auto object-contain select-none transition-transform duration-700 hover:scale-[1.05]"
             />
             
             {/* Interactive Overlays */}
             {BEEF_CUTS.map((cut) => (
               <div
                 key={cut.name}
-                className={`absolute cursor-pointer transition-all duration-300 rounded-lg flex items-center justify-center
+                className={`absolute cursor-pointer transition-all duration-300 rounded-lg flex items-center justify-center z-20
                   ${activeCut?.name === cut.name 
-                    ? 'bg-primary/20 border-2 border-primary ring-4 ring-primary/10' 
+                    ? 'bg-primary/20 border-2 border-primary ring-4 ring-primary/10 shadow-[0_0_30px_rgba(255,77,109,0.4)] scale-110' 
                     : 'bg-transparent hover:bg-primary/10 hover:border-2 hover:border-primary/50'
                   }`}
                 style={{
