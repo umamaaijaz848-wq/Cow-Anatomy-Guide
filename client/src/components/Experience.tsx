@@ -159,16 +159,6 @@ export const Experience = () => {
                     {activeCut.description}
                   </p>
                 </div>
-                <div className="md:w-px h-24 bg-neutral-100 hidden md:block"></div>
-                <div className="flex flex-col gap-4">
-                  <div className="bg-neutral-50 p-4 rounded-2xl border border-neutral-100">
-                    <p className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1">Recommended Cooking</p>
-                    <p className="font-medium">Varies by specific selection</p>
-                  </div>
-                  <button className="bg-primary text-white px-8 py-3 rounded-xl font-bold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20">
-                    View Recipe Pairs
-                  </button>
-                </div>
               </div>
             )}
           </div>
